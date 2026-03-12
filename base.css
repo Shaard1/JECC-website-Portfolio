@@ -1,0 +1,272 @@
+/* ================= RESET ================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Montserrat", sans-serif;
+}
+
+/* ================= ROOT VARIABLES ================= */
+
+:root{
+
+--bg-main:#050705;
+--text-main:#e8f5e9;
+--accent:#22c55e;
+--text-muted:#9ca3af;
+
+--nav-bg:rgba(10,15,12,0.55);
+
+}
+
+/* ================= LIGHT MODE ================= */
+
+.light-mode{
+
+--bg-main:#f5f7f6;
+--text-main:#0b1b13;
+
+--nav-bg:rgba(255,255,255,0.65);
+
+}
+
+/* ================= GLOBAL ================= */
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background-color:var(--bg-main);
+color:var(--text-main);
+
+line-height:1.6;
+overflow-x:hidden;
+
+transition:
+background-color 0.5s ease,
+color 0.5s ease;
+
+}
+
+/* ================= INTRO LOADING ================= */
+
+body.loading{
+overflow:hidden;
+}
+
+body.loading .hero-video{
+opacity:0;
+}
+
+body.loading .navbar{
+opacity:0;
+transform:translateY(-40px);
+}
+
+/* ================= INTRO TEXT ANIMATION ================= */
+
+.hero-left h1{
+opacity:0;
+transform:translateY(40px);
+transition:all 1s ease;
+}
+
+.hero-right p{
+opacity:0;
+transform:translateY(40px);
+transition:all 1s ease 0.4s;
+}
+
+body.loaded .hero-left h1{
+opacity:1;
+transform:translateY(0);
+}
+
+body.loaded .hero-right p{
+opacity:1;
+transform:translateY(0);
+}
+
+/* NAVBAR APPEAR */
+
+body.loading .nav-wrapper{
+opacity:0;
+top:-80px;
+}
+
+body.loaded .nav-wrapper{
+opacity:1;
+top:1.6%;
+transition:top 0.8s ease, opacity 0.8s ease;
+transition-delay:1s;
+}
+
+/* HERO VIDEO FADE */
+
+body.loaded .hero-video{
+opacity:1;
+transition:opacity 1.2s ease 1s;
+}
+
+/* ================= LINKS ================= */
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* ================= MEDIA ================= */
+
+img,video{
+max-width:100%;
+display:block;
+}
+
+/* ================= SELECTION ================= */
+
+::selection{
+background:var(--accent);
+color:black;
+}
+
+/* ================= RESPONSIVE GLOBAL ================= */
+
+/* LARGE DESKTOP */
+
+@media (max-width:1440px){
+
+.hero{
+padding:0 80px;
+}
+
+.intro{
+padding:0 80px;
+}
+
+}
+
+/* LAPTOP  */
+
+@media (max-width:1024px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+gap:40px;
+padding:120px 40px 80px;
+}
+
+.hero-left,
+.hero-right{
+width:100%;
+justify-content:center;
+}
+
+.hero-left h1{
+font-size:64px;
+text-align:center;
+}
+
+.hero-right p{
+font-size:30px;
+}
+
+.intro{
+padding:0 60px;
+}
+
+.hi{
+font-size:90px;
+}
+
+.intro h2{
+font-size:38px;
+}
+
+}
+
+/* TABLET */
+
+@media (max-width:768px){
+
+.hero-left h1{
+font-size:50px;
+}
+
+.hero-right p{
+font-size:24px;
+}
+
+.hi{
+font-size:70px;
+}
+
+.intro h2{
+font-size:30px;
+}
+
+.intro-video{
+height:120px;
+}
+
+}
+
+/* PHONE */
+
+@media (max-width:480px){
+
+.hero{
+padding:100px 24px 60px;
+}
+
+.hero-left h1{
+font-size:36px;
+}
+
+.hero-right p{
+font-size:18px;
+}
+
+.intro{
+padding:0 24px;
+}
+
+.hi{
+font-size:52px;
+}
+
+.intro h2{
+font-size:22px;
+}
+
+.intro-video{
+height:90px;
+margin-top:60px;
+}
+
+}
+
+/* SMALL PHONE */
+
+@media (max-width:375px){
+
+.hero-left h1{
+font-size:30px;
+}
+
+.hero-right p{
+font-size:16px;
+}
+
+.hi{
+font-size:44px;
+}
+
+.intro h2{
+font-size:20px;
+}
+
+}

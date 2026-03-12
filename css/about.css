@@ -1,0 +1,160 @@
+/* -------------------- ABOUT SECTION -------------------- */
+/* Main container for the About section */
+.about{
+min-height:100vh;           
+display:flex;              
+align-items:center;        
+justify-content:center;     
+gap:120px;                 
+padding:0 120px;         
+}
+
+/* -------------------- ABOUT MEDIA (VIDEO CONTAINER) -------------------- */
+/* Holds the video and controls its shape */
+.about-media{
+width:420px;               
+height:560px;              
+border-radius:40px;         
+overflow:hidden;           
+transform: translateY(50px)
+}
+
+/* Video styling */
+.about-media video{
+width:100%;                
+height:100%;              
+object-fit:cover;         
+}
+
+
+/* -------------------- ABOUT TEXT CONTAINER -------------------- */
+/* Holds the heading and paragraph */
+.about-text{
+max-width:520px;           
+}
+
+
+/* About section title */
+.about-text h2{
+font-family:"Playfair Display", serif;
+font-style:italic;
+font-size:70pt;
+color:#facc15;
+
+transform:translateY(-1px);
+transform:translateX(150px);
+
+margin-bottom:30px;
+white-space:nowrap;
+}
+
+
+.about-text{
+max-width:750px; 
+}
+
+.about-text p{
+font-family:"Montserrat", sans-serif;
+font-size:25px;
+line-height:1.1;
+color:#e6e6e6;
+color:var(--text-secondary);
+text-align:justify;     
+}
+
+/* ================= ABOUT RESPONSIVE ================= */
+
+/* 1440px */
+
+@media (max-width:1440px){
+
+.about{
+padding:0 80px;
+}
+
+}
+
+/* 1024px */
+
+@media (max-width:1024px){
+
+.about{
+flex-direction:column;
+text-align:center;
+gap:60px;
+padding:80px 40px;
+}
+
+.about-media{
+width:320px;
+height:440px;
+transform:none;
+}
+
+.about-text h2{
+font-size:48px;
+transform:none;
+}
+
+.about-text p{
+font-size:20px;
+}
+
+}
+
+/* 768px */
+
+@media (max-width:768px){
+
+.about-media{
+width:280px;
+height:380px;
+}
+
+.about-text h2{
+font-size:40px;
+}
+
+.about-text p{
+font-size:18px;
+}
+
+}
+
+/* 480px */
+
+@media (max-width:480px){
+
+.about{
+padding:60px 24px;
+}
+
+.about-media{
+width:240px;
+height:320px;
+}
+
+.about-text h2{
+font-size:34px;
+}
+
+.about-text p{
+font-size:16px;
+}
+
+}
+
+/* 375px */
+
+@media (max-width:375px){
+
+.about-media{
+width:200px;
+height:280px;
+}
+
+.about-text h2{
+font-size:28px;
+}
+
+}
